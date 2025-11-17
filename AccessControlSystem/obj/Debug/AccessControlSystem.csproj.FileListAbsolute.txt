@@ -1,0 +1,15 @@
+D:\PROJECT\AccessControlSystem\AccessControlSystem\bin\Debug\AccessControlSystem.exe.config
+D:\PROJECT\AccessControlSystem\AccessControlSystem\bin\Debug\AccessControlSystem.exe
+D:\PROJECT\AccessControlSystem\AccessControlSystem\bin\Debug\AccessControlSystem.pdb
+D:\PROJECT\AccessControlSystem\AccessControlSystem\obj\Debug\AccessControlSystem.csproj.AssemblyReference.cache
+D:\PROJECT\AccessControlSystem\AccessControlSystem\obj\Debug\AccessControlSystem.frmMain.resources
+D:\PROJECT\AccessControlSystem\AccessControlSystem\obj\Debug\AccessControlSystem.Properties.Resources.resources
+D:\PROJECT\AccessControlSystem\AccessControlSystem\obj\Debug\AccessControlSystem.csproj.GenerateResource.cache
+D:\PROJECT\AccessControlSystem\AccessControlSystem\obj\Debug\AccessControlSystem.csproj.CoreCompileInputs.cache
+D:\PROJECT\AccessControlSystem\AccessControlSystem\obj\Debug\AccessControlSystem.exe
+D:\PROJECT\AccessControlSystem\AccessControlSystem\obj\Debug\AccessControlSystem.pdb
+D:\PROJECT\AccessControlSystem\AccessControlSystem\bin\Debug\NLog.config
+D:\PROJECT\AccessControlSystem\AccessControlSystem\bin\Debug\NLog.dll
+D:\PROJECT\AccessControlSystem\AccessControlSystem\bin\Debug\NLog.xml
+D:\PROJECT\AccessControlSystem\AccessControlSystem\obj\Debug\AccessControlSystem.exe.config
+D:\PROJECT\AccessControlSystem\AccessControlSystem\obj\Debug\AccessCo.F8BF9252.Up2Date
